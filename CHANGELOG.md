@@ -1,6 +1,18 @@
 # Changelog
 
 
+## v3.2.0
+
+[compare changes](https://github.com/ahmedrangel/animeav1-api/compare/v3.1.0...v3.2.0)
+
+### 🚀 Enhancements
+
+- **anime:** Add episode route alias ([c5f932f](https://github.com/ahmedrangel/animeav1-api/commit/c5f932f))
+
+### ❤️ Contributors
+
+- Ahmed Rangel ([@ahmedrangel](https://github.com/ahmedrangel))
+
 ## v3.1.0
 
 [compare changes](https://github.com/ahmedrangel/animeav1-api/compare/v3.0.1...v3.1.0)
