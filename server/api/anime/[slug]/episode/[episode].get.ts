@@ -16,7 +16,7 @@ export default defineCachedEventHandler(async (event) => {
   };
 }, {
   swr: false,
-  maxAge: 86400,
+  maxAge: 172800,
   name: "episode",
   group: "anime",
   getKey: (event) => {
