@@ -1,6 +1,18 @@
 # Changelog
 
 
+## v3.2.1
+
+[compare changes](https://github.com/ahmedrangel/animeav1-api/compare/v3.2.0...v3.2.1)
+
+### 🔥 Performance
+
+- **anime:** Extend episode cache to two days ([a2ee7c3](https://github.com/ahmedrangel/animeav1-api/commit/a2ee7c3))
+
+### ❤️ Contributors
+
+- Ahmed Rangel ([@ahmedrangel](https://github.com/ahmedrangel))
+
 ## v3.2.0
 
 [compare changes](https://github.com/ahmedrangel/animeav1-api/compare/v3.1.0...v3.2.0)
