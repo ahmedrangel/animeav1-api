@@ -77,10 +77,5 @@ export default defineNuxtConfig({
       autoInit: false,
       stylistic: true
     }
-  },
-  scalar: {
-    agent: {
-      disabled: true
-    }
   }
 });

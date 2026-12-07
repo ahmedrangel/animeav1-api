@@ -1,3 +1,8 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
 .light-mode {
   --scalar-background-1: #f3f3ee!important;
   --scalar-background-2: #e8e8e3!important;

@@ -175,3 +175,5 @@ dist
 .data
 
 .output
+
+.github/modernize/.runtime/agent-hooks

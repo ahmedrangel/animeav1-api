@@ -73,7 +73,7 @@ defineRouteMeta({
                         properties: {
                           name: { type: "string" },
                           url: { type: "string" },
-                          type: { type: "string" },
+                          type: { type: "string" }
                         },
                         required: ["name", "url", "type"]
                       }

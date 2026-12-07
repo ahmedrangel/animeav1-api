@@ -64,8 +64,6 @@ export default defineEventHandler(async (event) => {
 
   const mappedOrder = orderKeyMap[order || "default"];
 
-  console.log(`Mapped order: ${mappedOrder}`);
-
   const search = await searchAnimesByFilter({ ...body, order: mappedOrder, page });
   if (!search || !search?.media?.length) {
     throw createError({
