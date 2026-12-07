@@ -1,6 +1,19 @@
 # Changelog
 
 
+## v3.2.4
+
+[compare changes](https://github.com/ahmedrangel/animeav1-api/compare/v3.2.3...v3.2.4)
+
+### 🎨 Styles
+
+- Remove custom Scalar theme overrides ([8640fc3](https://github.com/ahmedrangel/animeav1-api/commit/8640fc3))
+- **docs:** Apply Fastify API theme ([87fbe28](https://github.com/ahmedrangel/animeav1-api/commit/87fbe28))
+
+### ❤️ Contributors
+
+- Ahmed Rangel ([@ahmedrangel](https://github.com/ahmedrangel))
+
 ## v3.2.3
 
 [compare changes](https://github.com/ahmedrangel/animeav1-api/compare/v3.2.2...v3.2.3)
