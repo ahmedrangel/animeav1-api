@@ -1,6 +1,26 @@
 # Changelog
 
 
+## v3.2.2
+
+[compare changes](https://github.com/ahmedrangel/animeav1-api/compare/v3.2.1...v3.2.2)
+
+### 🩹 Fixes
+
+- **api:** Update error status and schemas ([303f6c7](https://github.com/ahmedrangel/animeav1-api/commit/303f6c7))
+
+### 📖 Documentation
+
+- **api:** Add episode thumbnail to schema ([093a1d8](https://github.com/ahmedrangel/animeav1-api/commit/093a1d8))
+
+### 🏡 Chore
+
+- **docs:** Expand API responses by default ([c3f4d11](https://github.com/ahmedrangel/animeav1-api/commit/c3f4d11))
+
+### ❤️ Contributors
+
+- Ahmed Rangel ([@ahmedrangel](https://github.com/ahmedrangel))
+
 ## v3.2.1
 
 [compare changes](https://github.com/ahmedrangel/animeav1-api/compare/v3.2.0...v3.2.1)
