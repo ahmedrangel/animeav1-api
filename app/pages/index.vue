@@ -16,7 +16,8 @@ const configuration: AnyApiReferenceConfiguration = {
   },
   documentDownloadType: "none",
   url: "/openapi.json",
-  expandAllResponses: true
+  expandAllResponses: true,
+  theme: "fastify"
 };
 </script>
 
