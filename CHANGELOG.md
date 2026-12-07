@@ -1,6 +1,10 @@
 # Changelog
 
 
+## v3.2.3
+
+[compare changes](https://github.com/ahmedrangel/animeav1-api/compare/v3.2.2...v3.2.3)
+
 ## v3.2.2
 
 [compare changes](https://github.com/ahmedrangel/animeav1-api/compare/v3.2.1...v3.2.2)
