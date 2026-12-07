@@ -12,7 +12,7 @@ export default defineEventHandler(async (event) => {
   const invalid_order = !orders?.includes(order);
   if (order && invalid_order) {
     throw createError({
-      statusCode: 400,
+      status: 400,
       message: `Orden no válido: ${order}`,
       data: { success: false, error: `Orden no válido: ${order}`, hint: orders }
     });
@@ -21,7 +21,7 @@ export default defineEventHandler(async (event) => {
   const invalid_types = body?.types?.filter((t: string) => !types?.includes(t));
   if (invalid_types?.length) {
     throw createError({
-      statusCode: 400,
+      status: 400,
       message: `Tipos no válidos: ${invalid_types?.join(", ")}`,
       data: { success: false, error: `Tipos no válidos: ${invalid_types?.join(", ")}`, hint: types }
     });
@@ -30,7 +30,7 @@ export default defineEventHandler(async (event) => {
   const invalid_genres = body?.genres?.filter((g: string) => !genres?.includes(g));
   if (invalid_genres?.length) {
     throw createError({
-      statusCode: 400,
+      status: 400,
       message: `Géneros no válidos: ${invalid_genres?.join(", ")}`,
       data: { success: false, error: `Géneros no válidos: ${invalid_genres?.join(", ")}`, hint: genres }
     });
@@ -39,7 +39,7 @@ export default defineEventHandler(async (event) => {
   const invalid_statuses = body?.statuses?.filter((s: string) => !statuses?.includes(s));
   if (invalid_statuses?.length) {
     throw createError({
-      statusCode: 400,
+      status: 400,
       message: `Estados no válidos: ${invalid_statuses?.join(", ")}`,
       data: { success: false, error: `Estados no válidos: ${invalid_statuses?.join(", ")}`, hint: StatusEnum }
     });
@@ -47,7 +47,7 @@ export default defineEventHandler(async (event) => {
 
   if (body?.genres?.length > 4) {
     throw createError({
-      statusCode: 400,
+      status: 400,
       message: "Solo se permite un máximo de 4 géneros",
       data: { success: false, error: "Solo se permite un máximo de 4 géneros" }
     });
@@ -67,7 +67,7 @@ export default defineEventHandler(async (event) => {
   const search = await searchAnimesByFilter({ ...body, order: mappedOrder, page });
   if (!search || !search?.media?.length) {
     throw createError({
-      statusCode: 404,
+      status: 404,
       message: "No se han encontrado resultados en la búsqueda",
       data: { success: false, error: "No se han encontrado resultados en la búsqueda" }
     });
@@ -214,6 +214,7 @@ defineRouteMeta({
                 error: { type: "boolean", example: true },
                 url: { type: "string" },
                 statusCode: { type: "number", example: 404 },
+                statusMessage: { type: "string" },
                 message: { type: "string" },
                 data: {
                   type: "object",
@@ -224,7 +225,7 @@ defineRouteMeta({
                   required: ["success", "error"]
                 }
               },
-              required: ["error", "url", "statusCode", "message", "data"]
+              required: ["error", "url", "statusCode", "statusMessage", "message", "data"]
             }
           }
         }
@@ -239,6 +240,7 @@ defineRouteMeta({
                 error: { type: "boolean", example: true },
                 url: { type: "string" },
                 statusCode: { type: "number", example: 400 },
+                statusMessage: { type: "string" },
                 message: { type: "string" },
                 data: {
                   type: "object",
@@ -249,7 +251,7 @@ defineRouteMeta({
                   required: ["success", "error"]
                 }
               },
-              required: ["error", "url", "statusCode", "message", "data"]
+              required: ["error", "url", "statusCode", "statusMessage", "message", "data"]
             }
           }
         }

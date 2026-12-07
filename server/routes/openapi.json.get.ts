@@ -1,7 +1,7 @@
 export default defineEventHandler(async (event) => {
   const config = useRuntimeConfig(event);
   const nitroOpenAPI = await $fetch("/_openapi.json").catch(() => null);
-  if (!nitroOpenAPI) throw createError({ statusCode: 500 });
+  if (!nitroOpenAPI) throw createError({ status: 500 });
   const filteredPaths: Record<string, Record<string, any>> = {};
   for (const [path, methods] of Object.entries(nitroOpenAPI.paths as Record<string, Record<string, any>>)) {
     const filteredMethods: Record<string, any> = {};
