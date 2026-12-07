@@ -15,7 +15,8 @@ const configuration: AnyApiReferenceConfiguration = {
     clientKey: "fetch"
   },
   documentDownloadType: "none",
-  url: "/openapi.json"
+  url: "/openapi.json",
+  expandAllResponses: true
 };
 </script>
 
