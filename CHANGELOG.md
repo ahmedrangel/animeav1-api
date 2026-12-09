@@ -1,6 +1,18 @@
 # Changelog
 
 
+## v3.3.0
+
+[compare changes](https://github.com/ahmedrangel/animeav1-api/compare/v3.2.4...v3.3.0)
+
+### 🚀 Enhancements
+
+- **search:** Support filters in GET search ([8a6c624](https://github.com/ahmedrangel/animeav1-api/commit/8a6c624))
+
+### ❤️ Contributors
+
+- Ahmed Rangel ([@ahmedrangel](https://github.com/ahmedrangel))
+
 ## v3.2.4
 
 [compare changes](https://github.com/ahmedrangel/animeav1-api/compare/v3.2.3...v3.2.4)
