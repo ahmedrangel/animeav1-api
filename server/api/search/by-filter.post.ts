@@ -1,4 +1,4 @@
-import { searchAnimesByFilter, GenreEnum, StatusEnum, TypeEnum, OrderEnum } from "animeav1-scraper";
+import { searchAnime, GenreEnum, StatusEnum, TypeEnum, OrderEnum } from "animeav1-scraper";
 
 const genres = Object.values(GenreEnum);
 const statuses = Object.values(StatusEnum);
@@ -64,7 +64,7 @@ export default defineEventHandler(async (event) => {
 
   const mappedOrder = orderKeyMap[order || "default"];
 
-  const search = await searchAnimesByFilter({ ...body, order: mappedOrder, page });
+  const search = await searchAnime({ ...body, order: mappedOrder, page });
   if (!search || !search?.media?.length) {
     throw createError({
       status: 404,
@@ -82,6 +82,7 @@ defineRouteMeta({
   openAPI: {
     tags: ["Search"],
     summary: "Busca usando filtros",
+    deprecated: true,
     description: "Ejecuta una búsqueda de animes utilizando filtros como tipo, géneros y estados.",
     requestBody: {
       content: {

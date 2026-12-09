@@ -34,15 +34,15 @@
     "@nuxt/eslint": "^1.17.0",
     "@nuxthub/core": "^0.10.15",
     "@nuxtjs/sitemap": "^9.3.0",
-    "@scalar/nuxt": "^0.6.102",
+    "@scalar/nuxt": "^0.6.103",
     "@stylistic/eslint-plugin": "^6.1.0",
     "@types/node": "^26.6.11",
-    "animeav1-scraper": "^0.4.3",
+    "animeav1-scraper": "^0.5.0",
     "changelogen": "^0.6.2",
     "eslint": "^10.16.0",
     "nuxt": "^4.7.1",
-    "wrangler": "^4.171.1",
+    "wrangler": "^4.172.1",
     "zod": "^4.6.7"
   },
-  "packageManager": "pnpm@12.26.0"
+  "packageManager": "pnpm@12.28.0"
 }

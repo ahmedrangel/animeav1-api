@@ -16,11 +16,7 @@ https://animeav1.ahmedrangel.com/api
 ### Search
 `GET` [/search](https://animeav1.ahmedrangel.com/#tag/search/GET/api/search)
 
-`POST` [/search/by-filter](https://animeav1.ahmedrangel.com/#tag/search/POST/api/search/by-filter)
-
 `GET` [/search/by-url](https://animeav1.ahmedrangel.com/#tag/search/GET/api/search/by-url)
 
 ### List
 `GET` [/list/latest-episodes](https://animeav1.ahmedrangel.com/#tag/list/GET/api/list/latest-episodes)
-
-`GET` [/list/animes-on-air](https://animeav1.ahmedrangel.com/#tag/list/GET/api/list/animes-on-air)

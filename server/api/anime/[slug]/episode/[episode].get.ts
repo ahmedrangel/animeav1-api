@@ -28,7 +28,8 @@ export default defineCachedEventHandler(async (event) => {
 defineRouteMeta({
   openAPI: {
     tags: ["Anime"],
-    summary: "Episodio por Slug y Número (Route Alias)",
+    summary: "Episodio por Slug y Número",
+    deprecated: true,
     description: "Obtiene un episodio especificado por \"slug\" y \"episode\".",
     parameters: [
       {
