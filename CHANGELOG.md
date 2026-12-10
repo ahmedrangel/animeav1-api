@@ -1,6 +1,18 @@
 # Changelog
 
 
+## v3.4.0
+
+[compare changes](https://github.com/ahmedrangel/animeav1-api/compare/v3.3.0...v3.4.0)
+
+### 🚀 Enhancements
+
+- **search:** Update response fields ([686c380](https://github.com/ahmedrangel/animeav1-api/commit/686c380))
+
+### ❤️ Contributors
+
+- Ahmed Rangel ([@ahmedrangel](https://github.com/ahmedrangel))
+
 ## v3.3.0
 
 [compare changes](https://github.com/ahmedrangel/animeav1-api/compare/v3.2.4...v3.3.0)
