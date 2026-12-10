@@ -74,7 +74,8 @@ export default defineEventHandler(async (event) => {
   }
   return {
     success: true,
-    data: search
+    // Added for compatibility with previous versions that used "foundPages"
+    data: { ...search, foundPages: search.totalPages }
   };
 });
 
@@ -166,7 +167,7 @@ defineRouteMeta({
     ],
     responses: {
       200: {
-        description: "Retorna un objeto con varios atributos, incluyendo \"previousPage\" y \"nextPage\", que indican si hay más páginas de resultados disponibles antes o después de la página actual. El atributo \"foundPages\" indica cuántas páginas de resultados se encontraron en total. El atributo \"data\" es un arreglo que contiene objetos con información detallada sobre cada anime encontrado. Cada objeto contiene información como el título, la portada, el sinopsis, el slug, el tipo y la url del anime.",
+        description: "Retorna un objeto con varios atributos, incluyendo \"previousPage\" y \"nextPage\", que indican si hay más páginas de resultados disponibles antes o después de la página actual. El atributo \"totalPages\" indica cuántas páginas de resultados se encontraron en total. El atributo \"data\" es un arreglo que contiene objetos con información detallada sobre cada anime encontrado. Cada objeto contiene información como el título, la portada, el sinopsis, el slug, el tipo y la url del anime.",
         content: {
           "application/json": {
             schema: {
@@ -180,12 +181,14 @@ defineRouteMeta({
                     hasNextPage: { type: "boolean" },
                     previousPage: { type: "string", nullable: true },
                     nextPage: { type: "string", nullable: true },
-                    foundPages: { type: "number", example: 10 },
+                    totalPages: { type: "number", example: 10 },
+                    totalResults: { type: "number", example: 100 },
                     media: {
                       type: "array",
                       items: {
                         type: "object",
                         properties: {
+                          id: { type: "number" },
                           title: { type: "string" },
                           cover: { type: "string" },
                           synopsis: { type: "string" },
@@ -193,11 +196,11 @@ defineRouteMeta({
                           type: { type: "string" },
                           url: { type: "string" }
                         },
-                        required: ["title", "cover", "synopsis", "slug", "type", "url"]
+                        required: ["id", "title", "cover", "synopsis", "slug", "type", "url"]
                       }
                     }
                   },
-                  required: ["currentPage", "hasNextPage", "previousPage", "nextPage", "foundPages", "media"]
+                  required: ["currentPage", "hasNextPage", "previousPage", "nextPage", "totalPages", "totalResults", "media"]
                 }
               },
               required: ["success", "data"]

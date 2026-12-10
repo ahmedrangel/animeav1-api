@@ -234,8 +234,8 @@ importers:
         specifier: ^26.6.11
         version: 26.6.11
       animeav1-scraper:
-        specifier: ^0.5.0
-        version: 0.5.0
+        specifier: ^0.6.0
+        version: 0.6.0
       changelogen:
         specifier: ^0.6.2
         version: 0.6.2(magicast@0.5.5)
@@ -2689,8 +2689,8 @@ packages:
   ajv@6.15.0:
     resolution: {integrity: sha512-fgFx7Hfoq60ytK2c7DhnF8jIvzYgOMxfugjLOSMHjLIPgenqa7S7oaagATUq99mV6IYvN2tRmC0wnTYX6iPbMw==}
 
-  animeav1-scraper@0.5.0:
-    resolution: {integrity: sha512-6AsYRdeV62WCdk6fZ97cWcx5unCs4lXUP8FnmT6aTSEXVKFZnY7lIqGN8vBMkdGUj1lr7fUOiaaA858ZWZrkaw==}
+  animeav1-scraper@0.6.0:
+    resolution: {integrity: sha512-Jvp0u5hk8FTayQqvKbqfDpM9JRDLMvK/7pIF+eHPw4ErxphWo/9smCmtq3h6s6rQ4fqhdDuSNOci4RnTe690Yw==}
 
   ansi-regex@6.6.0:
     resolution: {integrity: sha512-XZ5apbzreCbXSKwPjJstu8R0zOi247w3XYwWxtwBXgpZrCyc1Ka7p9/xY0A9/diMewmHbEKz+FIraWaEWjlN5g==}
@@ -8852,7 +8852,7 @@ snapshots:
       json-schema-traverse: 0.4.1
       uri-js: 4.4.1
 
-  animeav1-scraper@0.5.0:
+  animeav1-scraper@0.6.0:
     dependencies:
       cheerio: 1.2.0
       ofetch: 1.5.1
